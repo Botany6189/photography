@@ -1,0 +1,6 @@
+[submodule "photography/themes/gallery"]
+	path = photography/themes/gallery
+	url = https://github.com/nicokaiser/hugo-theme-gallery.git
+[submodule "photography/themes/hugo-cloak-email"]
+	path = photography/themes/hugo-cloak-email
+	url = https://github.com/martignoni/hugo-cloak-email.git
